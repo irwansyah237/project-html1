@@ -1,0 +1,26 @@
+jumdata = int(input('jumlah mahasiswa = '))
+
+data = []
+hasil = []
+plus = 0
+for i in range (jumdata):
+    if i < jumdata:
+        nama = input('nama = ')
+        uts = int(input('uts = '))
+        uas = int(input('uas = '))
+        dota = [
+        {'nama': nama, 'uts' : uts, 'uas' : uas}
+        ]
+        data += dota
+        nilai_akhir = (uts * 0.4) + (uas * 0.6)
+        if nilai_akhir >=
+        doti = [
+        {'nama': nama, 'nilai akhir' : nilai_akhir, 'grade' : }
+        ]
+        hasil 
+    else:
+        break
+print(data)
+
+for i in data:
+    print(nama, uts, uas)

@@ -1,0 +1,12 @@
+jumdata = int(input('jumlah mahasiswa = '))
+
+data = [
+    {'nama': '', 'uts' : '', 'uas' : ''}
+]
+plus = 0
+for i in jumdata:
+    plus += 1
+    if plus < jumdata:
+        nama = input('nama = ')
+        uts = int(input('uts = '))
+        data = 

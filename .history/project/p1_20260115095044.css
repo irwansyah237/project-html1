@@ -1,0 +1,17 @@
+
+.font1 {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+h3 {
+    text-align: center;
+    margin-top: 40px;
+}
+.font2 {
+  font-family:  "Satisfy", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
